@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --clt-ink: #2f3530;
+        --clt-muted: #8a8376;
+        --clt-line: #ddd8cf;
+        --clt-panel: #fcfbf8;
+        --clt-accent: #4f8b70;
+        --clt-accent-strong: #447960;
+        --clt-warm: #e7c99c;
+        --clt-danger: #b84843;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    body {
+        color: var(--clt-ink);
+        background:
+            radial-gradient(circle at top left, rgba(255, 255, 255, 0.72), transparent 30%),
+            linear-gradient(180deg, #f6f4ef 0%, #f1efe9 100%);
+    }
+
+    ::selection {
+        color: white;
+        background: rgba(79, 139, 112, 0.9);
+    }
+}
